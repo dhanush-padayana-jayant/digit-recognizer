@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "n_train": 1347,
+  "n_test": 450,
+  "cv_accuracy": {
+    "knn": {
+      "mean_acc": 0.9733,
+      "std": 0.0043
+    },
+    "logistic_regression": {
+      "mean_acc": 0.9658,
+      "std": 0.0104
+    },
+    "random_forest": {
+      "mean_acc": 0.977,
+      "std": 0.0109
+    },
+    "svm_rbf": {
+      "mean_acc": 0.9792,
+      "std": 0.0051
+    }
+  },
+  "best_model": "svm_rbf",
+  "test_accuracy": 0.9822,
+  "test_errors": 8
+}
